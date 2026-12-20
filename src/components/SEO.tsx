@@ -18,7 +18,9 @@ export default function SEO({
   imageAlt = BUSINESS.name,
   schema,
 }: SEOProps) {
-  const canonical = `${BUSINESS.domain}${path}`;
+  const normalizedPath =
+    !path || path === '/' ? '/' : path.endsWith('/') ? path : `${path}/`;
+  const canonical = `${BUSINESS.domain}${normalizedPath}`;
   const url = canonical;
 
   return (

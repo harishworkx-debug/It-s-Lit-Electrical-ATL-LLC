@@ -144,8 +144,8 @@ export const SERVICES: ServiceData[] = [
     tagline: 'Rapid-response emergency electrical repair in Atlanta',
     image: IMAGES.safetyGear,
     imageAlt: 'Emergency electrician arriving to fix an electrical issue in Atlanta',
-    metaTitle: 'Emergency Electrician in Atlanta, GA | It\'s Lit Electrical',
-    metaDescription: 'Need emergency electrical help in Atlanta? Contact It\'s Lit Electrical ATL LLC for current availability and safe next steps.',
+    metaTitle: 'Emergency Electrician Atlanta, GA | It\'s Lit Electrical',
+    metaDescription: 'Need emergency electrical help in Atlanta, GA? Contact It\'s Lit Electrical ATL LLC for urgent electrical troubleshooting and repair. Call to confirm availability.',
     h1: 'Emergency Electrical Help in Atlanta',
     intro: 'Electrical emergencies do not wait for a convenient time. Sparking outlets, a sudden loss of power, or a breaker that keeps tripping can be incredibly dangerous. It\'s Lit Electrical ATL LLC provides rapid-response emergency electrician services in Atlanta to keep your home and family safe when you need us most.',
     sections: [
@@ -248,9 +248,9 @@ export const SERVICES: ServiceData[] = [
     imageAlt:
       'Electrician repairing a circuit breaker panel in Atlanta, Georgia',
     metaTitle:
-      'Electrical Repair in Atlanta, GA | It\'s Lit Electrical',
+      'Electrical Repair Atlanta, GA | It\'s Lit Electrical ATL LLC',
     metaDescription:
-      'Need electrical repairs in Atlanta, GA? Learn about electrical troubleshooting, common faults and repair services from It\'s Lit Electrical ATL LLC. Contact us to discuss your needs.',
+      'Get electrical repair in Atlanta, GA for faulty outlets, flickering lights, breaker problems and wiring issues. Contact It\'s Lit Electrical ATL LLC for an estimate.',
     h1: 'Electrical Repair Services in Atlanta, GA',
     intro:
       'From flickering lights to tripping breakers, electrical problems can disrupt your daily life and pose safety risks. It\'s Lit Electrical ATL LLC provides prompt, thorough electrical repair services throughout Atlanta, Georgia, helping homeowners restore safety and comfort quickly.',
@@ -311,9 +311,9 @@ export const SERVICES: ServiceData[] = [
     imageAlt:
       'Modern residential kitchen with electrical wiring and lighting in Atlanta',
     metaTitle:
-      'Residential Electrician in Atlanta, GA | It\'s Lit Electrical',
+      'Residential Electrician Atlanta, GA | Home Electrical Services',
     metaDescription:
-      'Looking for a residential electrician in Atlanta, GA? It\'s Lit Electrical ATL LLC handles all home electrical needs — wiring, panels, lighting, outlets & more. Call (470) 204-4987.',
+      'Looking for a residential electrician in Atlanta? Get help with home electrical repairs, wiring, outlets, lighting, panel upgrades and installations. Contact It\'s Lit Electrical ATL LLC.',
     h1: 'Residential Electrical Services for Atlanta Homes',
     intro:
       'Your home\'s electrical system powers everything from your morning routine to your family\'s comfort and safety. It\'s Lit Electrical ATL LLC is Atlanta\'s go-to residential electrician, providing comprehensive electrical services for homes of every age and size, from historic bungalows in Grant Park to new construction in West Midtown.',

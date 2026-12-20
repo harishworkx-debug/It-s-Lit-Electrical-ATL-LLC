@@ -155,7 +155,7 @@ export default function LocationPage() {
                         to={`/${primaryService.slug}-${BUSINESS.mainLocation.toLowerCase()}`}
                         className="inline-flex items-center gap-2 text-primary-600 font-bold hover:text-primary-700 transition-colors"
                       >
-                        Learn About {primaryService.name}
+                        {primaryService.name} in {BUSINESS.mainLocation}
                         <ArrowRight className="w-4 h-4" />
                       </Link>
                     </div>

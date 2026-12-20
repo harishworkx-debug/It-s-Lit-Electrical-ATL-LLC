@@ -70,7 +70,7 @@ export default function Home() {
     <>
       <SEO
         title="Electrician in Atlanta, GA | It's Lit Electrical ATL LLC"
-        description="Need an electrician in Atlanta, GA? It's Lit Electrical ATL LLC provides electrical service for homes and businesses. Call for service details and an estimate."
+        description="Need a reliable electrician in Atlanta, GA? It's Lit Electrical ATL LLC provides residential and commercial electrical repairs, panel upgrades, wiring, lighting and EV charger installation. Call today."
         path="/"
         image={IMAGES.hero}
         imageAlt={IMAGES.heroAlt}
@@ -83,6 +83,8 @@ export default function Home() {
           <img
             src={IMAGES.hero}
             alt={IMAGES.heroAlt}
+            fetchPriority="high"
+            decoding="async"
             className="w-full h-full object-cover opacity-50"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-secondary-950 via-secondary-950/85 to-secondary-950/30" />
